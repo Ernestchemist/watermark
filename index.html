@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Harvard Medical School – Academic Status Record</title>
+
+<!-- INTER FONT (INSTITUTIONAL STANDARD) -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Inter", -apple-system, BlinkMacSystemFont,
+                 "Segoe UI", Roboto, Arial, sans-serif;
+    font-size: 15px;
+    line-height: 1.6;
+    color: #1f1f1f;
+    background-color: #ffffff;
+}
+
+/* WATERMARK */
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background-image: url("harvard logo.png");
+    background-repeat: repeat;
+    background-size: 180px;
+    opacity: 0.07; /* Slightly visible, institutional standard */
+    z-index: -1;
+}
+
+/* CONTAINER */
+.container {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* HEADER */
+header {
+    text-align: center;
+    margin-bottom: 30px;
+    border-bottom: 2px solid #A51C30;
+    padding-bottom: 12px;
+}
+header img {
+    width: 200px;
+    max-width: 100%;
+    display: block;
+    margin: 0 auto;
+}
+header h1 {
+    color: #A51C30;
+    font-size: 26px;
+    font-weight: 600;
+    margin: 10px 0 4px 0;
+}
+header p {
+    font-size: 14px;
+    color: #333;
+    margin: 0;
+}
+
+/* STATUS SECTION */
+.status {
+    background-color: #f9f9f9;
+    border-left: 6px solid #A51C30;
+    padding: 20px;
+    margin-top: 30px;
+    text-align: center;
+}
+.status h2 {
+    color: #A51C30;
+    font-size: 22px;
+    font-weight: 600;
+    margin: 0 0 12px 0;
+}
+.status p {
+    font-size: 15px;
+    margin: 10px 0;
+}
+.status img {
+    width: 160px;
+    max-width: 100%;
+    border-radius: 6px;
+    margin-top: 15px;
+}
+
+/* SECTIONS */
+.section {
+    margin-top: 30px;
+}
+.section h2 {
+    color: #A51C30;
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+.card {
+    border: 1px solid #dddddd;
+    padding: 15px;
+    border-radius: 6px;
+    background-color: #ffffff;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+/* TABLE */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+th, td {
+    border: 1px solid #bbbbbb;
+    padding: 10px;
+    font-size: 13px;
+}
+th {
+    background-color: #8C1D18;
+    color: #ffffff;
+    text-align: left;
+    font-weight: 600;
+}
+td.center {
+    text-align: center;
+}
+
+/* FOOTER */
+footer {
+    margin-top: 50px;
+    padding: 16px 0;
+    background-color: #000000;
+    color: #ffffff;
+    font-size: 12px;
+    text-align: center;
+}
+footer p {
+    margin: 6px 0;
+}
+
+/* MOBILE */
+@media (max-width: 480px) {
+    body {
+        font-size: 14px;
+    }
+    header h1 {
+        font-size: 22px;
+    }
+    .status h2 {
+        font-size: 20px;
+    }
+    .status img {
+        width: 130px;
+    }
+    table th, table td {
+        font-size: 12px;
+        padding: 6px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<header>
+    <img src="harvard logo.png" alt="Harvard Medical School Logo">
+    <h1>Harvard Medical School</h1>
+    <p>Office of International Academic Assessment</p>
+</header>
+
+<section class="status">
+    <h2>Candidate Academic Status Notice</h2>
+
+    <p>
+    This notice confirms that <strong>Ernest Owusu</strong>, a national of <strong>Ghana</strong>, has undergone formal academic review and has satisfied all prerequisite academic requirements and is therefore <strong>eligible to sit for</strong> the International Medical Student Qualifying Examination.
+    </p>
+
+    <p>
+    Recorded Final Cumulative Grade Point Average (GPA): <strong>3.87</strong>
+    </p>
+
+    <img src="PaASSPORT PICTURE.jpeg" alt="Candidate Photograph">
+</section>
+
+<section class="section">
+<h2>Examination Structure</h2>
+<div class="card">
+<p>
+The qualifying examination assesses foundational biomedical knowledge and clinical readiness. Each assessment segment is administered under regulated conditions with structured intervals.
+</p>
+
+<table>
+<tr>
+<th>Assessment Area</th>
+<th class="center">Duration</th>
+<th>Scope</th>
+</tr>
+
+<tr>
+<td>Biomedical Sciences</td>
+<td class="center">7 hours</td>
+<td>Anatomy, Physiology, Biochemistry, Molecular Medicine</td>
+</tr>
+
+<tr>
+<td>Pathophysiology</td>
+<td class="center">7 hours</td>
+<td>Disease mechanisms and system based pathology</td>
+</tr>
+
+<tr>
+<td>Clinical Disciplines</td>
+<td class="center">7 hours</td>
+<td>Internal Medicine, Surgery, Paediatrics, Obstetrics and Gynaecology, Psychiatry</td>
+</tr>
+
+<tr>
+<td>Clinical Reasoning</td>
+<td class="center">7 hours</td>
+<td>Case based problem solving and diagnostic evaluation</td>
+</tr>
+</table>
+</div>
+</section>
+
+<section class="section">
+<h2>Registration and Fees</h2>
+<div class="card">
+<p>
+Eligible candidates are required to complete formal registration and remit a non refundable administrative fee of <strong>USD 540</strong>. Examination venue details will be communicated following verification of documentation and payment.
+</p>
+</div>
+</section>
+
+<section class="section">
+<h2>Academic and Professional Conduct</h2>
+<div class="card">
+<p>
+Candidates are subject to institutional regulations governing academic integrity, ethical behaviour, and professional standards. Failure to comply may result in withdrawal of eligibility.
+</p>
+</div>
+</section>
+
+<footer>
+<p>Harvard Medical School</p>
+<p>Office of International Academic Assessment</p>
+<p>© 2026 The President and Fellows of Harvard College</p>
+</footer>
+
+</div>
+
+</body>
+</html>
